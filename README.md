@@ -16,6 +16,17 @@
 
 ---
 
+## 🔐 Security Advisories
+
+Vulnerabilities I found and reported, published as GitHub Security Advisories with credit:
+
+| Advisory | Package | Severity | Issue |
+| --- | --- | --- | --- |
+| [GHSA-m8pj-hcr5-j2gc](https://github.com/yasudacloud/strapi-plugin-sso/security/advisories/GHSA-m8pj-hcr5-j2gc) | `strapi-plugin-sso` <= 1.0.9 (fixed in 1.0.10) | High | OIDC, Google and Azure AD sign-in logs the caller in as an existing admin matched by unverified email |
+| [GHSA-wq32-jg9g-6w5g](https://github.com/MONOGRID/gainmap-js/security/advisories/GHSA-wq32-jg9g-6w5g) | `@monogrid/gainmap-js` <= 3.7.4 (fixed in 3.7.5) | High | A 10-byte input hangs `extractXMP()` (uncontrolled resource consumption) |
+
+---
+
 ## 🌐 Connect
 
 [Twitter](https://twitter.com/block_hacks) •
