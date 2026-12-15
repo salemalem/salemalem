@@ -25,6 +25,7 @@ Vulnerabilities I found and reported, published as GitHub Security Advisories wi
 | [GHSA-m8pj-hcr5-j2gc](https://github.com/yasudacloud/strapi-plugin-sso/security/advisories/GHSA-m8pj-hcr5-j2gc) | Coming soon | `strapi-plugin-sso` <= 1.0.9 (fixed in 1.0.10) | High | OIDC, Google and Azure AD sign-in logs the caller in as an existing admin matched by unverified email |
 | [GHSA-wq32-jg9g-6w5g](https://github.com/MONOGRID/gainmap-js/security/advisories/GHSA-wq32-jg9g-6w5g) | Coming soon | `@monogrid/gainmap-js` <= 3.7.4 (fixed in 3.7.5) | High | A 10-byte input hangs `extractXMP()` (uncontrolled resource consumption) |
 | [GHSA-mmmf-62v6-9v95](https://github.com/opentypejs/opentype.js/security/advisories/GHSA-mmmf-62v6-9v95) | Coming soon | `opentype.js` <= 2.0.0 (fixed in 2.0.1) | High | A 64-byte WOFF font makes the parser allocate ~3 GB (spoofed table `origLength`, uncontrolled memory allocation) |
+| [GHSA-2qhq-466j-6xf6](https://github.com/honojs/node-server/security/advisories/GHSA-2qhq-466j-6xf6) | Coming soon | `@hono/node-server` <= 2.1.12 (fixed in 2.1.13) | Medium | Percent-encoded dot segments (`%2e%2e/`) in the request path are decoded and resolved, so a path allowlist at a reverse proxy can be bypassed (access-control bypass) |
 
 ---
 
